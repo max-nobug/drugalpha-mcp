@@ -28,7 +28,6 @@
 | 【海外地区销售】查询阿柏西普在美国市场的年度销售数据。 | `get_overseas_drug_sales` |
 | 【海外晨报】阅读最新海外生物医药晨报，分别整理两个已发布板块的要点。 | `get_morning_brief` |
 | 【公司公告点评】查找恒瑞医药最近一份创新药获批相关公告，阅读正文后做事件点评，并注明公告日期。 | `get_company_research_inputs` |
-| 【平台精选】查询平台当前的创新药公司精选。 | `get_official_stock_picks` |
 | 【药物说明书】查询卡瑞利珠单抗说明书，保留原文来源。 | `get_drug_instructions` |
 | 【中国药价】查询卡瑞利珠单抗的中国药品价格，区分规格、厂家和价格口径。 | `get_drug_prices` |
 | 【美国 WAC 报价】查询 Eylea 和 Eylea HD 的美国年度 WAC，区分规格、价格日期和计价核实状态。 | `get_drug_prices` |

@@ -28,7 +28,6 @@ Discover current tools and parameter schemas first. Use `resolve_entities` when 
 | 【Sales by geography】Find annual US sales of aflibercept. | `get_overseas_drug_sales` |
 | 【Overseas morning brief】Read the latest overseas biopharma morning brief and summarize both published sections separately. | `get_morning_brief` |
 | 【Announcement analysis】Find and read Hengrui’s latest covered innovative-drug approval announcement, then analyze the event with its announcement date. | `get_company_research_inputs` |
-| 【Platform selections】Show the platform’s current innovative-drug company selections. | `get_official_stock_picks` |
 | 【Drug instructions】Find camrelizumab prescribing information with its source. | `get_drug_instructions` |
 | 【China drug prices】Find Chinese camrelizumab prices by specification, manufacturer and price basis. | `get_drug_prices` |
 | 【US annual WAC】Find annual US WAC quotes for Eylea and Eylea HD by specification, price date and verification status. | `get_drug_prices` |
