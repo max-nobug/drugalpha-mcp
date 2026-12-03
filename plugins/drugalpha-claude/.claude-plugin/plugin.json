@@ -5,9 +5,9 @@
   "author": {
     "name": "DrugAlpha",
     "email": "zmxx00@126.com",
-    "url": "https://drugalpha.com/"
+    "url": "https://www.drugalpha.com/"
   },
-  "homepage": "https://drugalpha.com/",
+  "homepage": "https://www.drugalpha.com/",
   "repository": "https://github.com/max-nobug/drugalpha-mcp",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json"

@@ -4,10 +4,10 @@
   "description": "DrugAlpha Innovative Drug Database: read-only pipelines, clinical evidence, landscapes, sales, valuations, China/US costs and patents. 创新药数据库。",
   "author": {
     "name": "DrugAlpha",
-    "url": "https://drugalpha.com/",
+    "url": "https://www.drugalpha.com/",
     "email": "zmxx00@126.com"
   },
-  "homepage": "https://drugalpha.com/",
+  "homepage": "https://www.drugalpha.com/",
   "repository": "https://github.com/max-nobug/drugalpha-mcp",
   "keywords": [
     "biopharma",
@@ -30,7 +30,7 @@
       "技术分析及研究资料 · Technical analysis and research inputs",
       "已开放 Excel · Available Excel exports"
     ],
-    "websiteURL": "https://drugalpha.com/",
+    "websiteURL": "https://www.drugalpha.com/",
     "supportURL": "https://github.com/max-nobug/drugalpha-mcp/issues",
     "defaultPrompt": [
       "查询 IBI363 的管线进展和适应症布局。",

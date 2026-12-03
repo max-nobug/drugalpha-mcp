@@ -5,9 +5,9 @@ description: Query the DrugAlpha Innovative Drug Database for companies, drugs, 
 
 ## First use / 首次使用
 
-For a first-time user without an account, begin by directing them to the [DrugAlpha Innovative Drug Database](https://drugalpha.com/) to register, then complete browser authorization or create a personal key in their own account. Existing account holders can sign in; already connected users can query directly. Do not repeat registration or authorization prompts for normal queries.
+For a first-time user without an account, begin by directing them to the [DrugAlpha Innovative Drug Database](https://www.drugalpha.com/) to register, then complete browser authorization or create a personal key in their own account. Existing account holders can sign in; already connected users can query directly. Do not repeat registration or authorization prompts for normal queries.
 
-首次使用且尚无账号时，先提示用户到 [DrugAlpha 创新药数据库](https://drugalpha.com/) 注册账号，再登录完成浏览器授权或创建个人 Key。已有账号直接登录，已有正常连接直接查询，不在普通查询中重复要求注册或授权。
+首次使用且尚无账号时，先提示用户到 [DrugAlpha 创新药数据库](https://www.drugalpha.com/) 注册账号，再登录完成浏览器授权或创建个人 Key。已有账号直接登录，已有正常连接直接查询，不在普通查询中重复要求注册或授权。
 
 ## Query / 查询
 

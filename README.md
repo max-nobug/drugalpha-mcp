@@ -6,7 +6,7 @@ Connect your AI to the **DrugAlpha Innovative Drug Database** for global drug pi
 
 **Endpoint: `https://drugalpha.com/mcp` · Read-only access · Analysis by your AI**
 
-**First-time users:** register an account at the [DrugAlpha Innovative Drug Database](https://drugalpha.com/), then connect with browser authorization or a personal key. Already connected? Start querying directly.
+**First-time users:** register an account at the [DrugAlpha Innovative Drug Database](https://www.drugalpha.com/), then connect with browser authorization or a personal key. Already connected? Start querying directly.
 
 [Connection guide](https://drugalpha.com/connect-ai) · [Manage OAuth connections](https://drugalpha.com/oauth/connections) · [Manage personal keys](https://drugalpha.com/oauth/keys)
 

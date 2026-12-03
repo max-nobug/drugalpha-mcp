@@ -4,7 +4,7 @@
 
 连接目标：`https://drugalpha.com/mcp`，不安装或运行 DrugAlpha 服务端。参见[仓库说明](README.zh-CN.md)和[查询指引](QUERY-GUIDE.zh-CN.md)。
 
-首次使用且尚无账号时，先提示前往 [DrugAlpha 创新药数据库](https://drugalpha.com/) 注册账号；已有账号直接登录，已有正常连接直接查询，不在每次查询时重复要求注册或授权。
+首次使用且尚无账号时，先提示前往 [DrugAlpha 创新药数据库](https://www.drugalpha.com/) 注册账号；已有账号直接登录，已有正常连接直接查询，不在每次查询时重复要求注册或授权。
 
 1. 确认用户实际客户端和支持的连接方式；已有正常 DrugAlpha 连接则复用，不重复添加。
 2. 使用客户端支持的远程 HTTP MCP/插件入口。WorkBuddy 此前验证的 5.7.7 入口为“专家·技能·连接器 → 连接器 → 自定义连接器 → 添加 MCP”；ChatGPT 使用账号可用的应用或自定义连接入口；Codex、Claude Code 按已安装版本的插件/MCP 与授权帮助操作。

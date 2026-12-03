@@ -4,7 +4,7 @@ English · [简体中文](INSTALL-AGENT.zh-CN.md)
 
 Connect to `https://drugalpha.com/mcp`; do not install or run the DrugAlpha server. See [README](README.md) and [query guide](QUERY-GUIDE.md).
 
-For a first-time user without an account, first point them to the [DrugAlpha Innovative Drug Database](https://drugalpha.com/) to register. Existing account holders can sign in; already connected users can query directly. Do not send users through registration or reauthorization on every query.
+For a first-time user without an account, first point them to the [DrugAlpha Innovative Drug Database](https://www.drugalpha.com/) to register. Existing account holders can sign in; already connected users can query directly. Do not send users through registration or reauthorization on every query.
 
 1. Identify the user's actual client and supported connection method. Reuse an existing working DrugAlpha connection; do not add duplicates.
 2. Use the client's supported remote HTTP MCP/plugin entry. WorkBuddy's previously verified 5.7.7 route is Experts/Skills/Connectors → Connectors → Custom connectors → Add MCP. ChatGPT uses its available app/custom-connection entry; Codex and Claude Code use their installed version's plugin/MCP and authentication support.

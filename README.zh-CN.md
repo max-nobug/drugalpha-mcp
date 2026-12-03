@@ -6,7 +6,7 @@
 
 **服务地址：`https://drugalpha.com/mcp` · 只读访问 · 分析由你的 AI 完成**
 
-**首次使用：**请先到 [DrugAlpha 创新药数据库](https://drugalpha.com/) 注册账号，再通过浏览器授权或个人 Key 连接；已有正常连接的用户可直接查询。
+**首次使用：**请先到 [DrugAlpha 创新药数据库](https://www.drugalpha.com/) 注册账号，再通过浏览器授权或个人 Key 连接；已有正常连接的用户可直接查询。
 
 [图文接入说明](https://drugalpha.com/connect-ai) · [管理已授权连接](https://drugalpha.com/oauth/connections) · [管理个人 Key](https://drugalpha.com/oauth/keys)
 

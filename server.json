@@ -8,7 +8,7 @@
     "url": "https://github.com/max-nobug/drugalpha-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://drugalpha.com/",
+  "websiteUrl": "https://www.drugalpha.com/",
   "remotes": [
     { "type": "streamable-http", "url": "https://drugalpha.com/mcp" }
   ]
